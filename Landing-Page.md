@@ -24,7 +24,8 @@ We’re a group formed by 4 students of the first course of the degree “Design
 All the members of the group will have the function of develop the code of the game, because on this project, we only have to work on the code, the art will be recovered from the original videogame.
 
 
-## The index of sections :
+## The index of sections:
 
-## Team Photo
+## Team Photo:
+
 
