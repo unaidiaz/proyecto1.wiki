@@ -1,5 +1,5 @@
 # **Donkey Kong's Storyline**
-![Donkey Kong Original Art](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.cl%2Fpin%2F500955158551636939%2F&psig=AOvVaw1rHVhh7clqFohTI1hBI1b5&ust=1582907204466000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODAj4CT8ucCFQAAAAAdAAAAABAS)
+![](https://i.etsystatic.com/19265345/r/il/1c166b/1784660771/il_570xN.1784660771_nic5.jpg)
 All started when Shigeru Miyamoto was hired to make a new videogame for Nintendo.
 He planned to make a Popeye game, but Nintendo's license fell through.
 Later, Shigeru came up with new characters: Jumpman (later called Mario) and a gorilla, Donkey Kong.
