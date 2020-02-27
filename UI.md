@@ -16,6 +16,8 @@ When the player dies the game over message appears, after a few seconds a new sc
 # HUD analysis:
 
 The HUD is composed by five main elements: on the high top, we can find the high score marked in red, with the points just below it. On the high left there are the player points of the current play, they can be achieved reaching objects on the map or dodging the barrels and enemies, below the points, we can find the player life represented with three little Mario, when the player loses, one of them disappear, and if all of them are out, the player dies causing the game over.
+
+
 On the right part of the HUD, there is the number of the current level displayed in blue, above the level, we have the showiest part of the HUD, which is the bonus of the level, is marked in different colors depending on the phase where the player is , the bonus goes down at the time the time is passing, if the player is fast, the bonus will be higher.
 ![](https://drive.google.com/file/d/13NCYJ_eF9jhYJNqzBey_KQih9hqV1hcX/view)
 
