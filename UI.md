@@ -1,7 +1,7 @@
 # Workflow of the menus:
 
 At the very start of the game the player can see a ranking of the best scores of the arcade machine and the text “INSERT COIN” on the middle of the screen. When time goes by, a gameplay of the first level of the game is reproduced to show the player the mechanics of the game. After that the title screen of the game is represented on the screen.
-![](file:///C:/Users/david/OneDrive/Escritorio/IMAGES/HIGH%20SCORES.PNG)
+![](https://i.ytimg.com/vi/rYNMatF5hcU/maxresdefault.jpg)
 
 The title screen of Donkey Kong has the logo of the game on the middle of the screen and at first blinks in two different colors to attract the player, below the logo there is the sprite of the villain of the game, Donkey Kong. Below the sprite there is the copyright of the game “©1981 NINTENDO OF AMERICA INC.”, and above the logo we can see the HUD of the game.
 ![](https://drive.google.com/file/d/1YL5aPKwqIncCxbHBB36d3MPLijqM8QDF/view)
