@@ -26,4 +26,4 @@ All the members of the group will have the function of develop the code of the g
 
 ## Team Photo:
 
-![](<a href="https://ibb.co/ZSgqq6S"><img src="https://i.ibb.co/ZSgqq6S/IMG-20200227-120316.jpg" alt="IMG-20200227-120316" border="0"></a>)
+![](<a href="https://ibb.co/ZSgqq6S"><img src="https://i.ibb.co/YXdHH7X/IMG-20200227-120316.jpg" alt="IMG-20200227-120316" border="0"></a>)
