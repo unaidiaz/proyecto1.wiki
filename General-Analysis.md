@@ -1,5 +1,3 @@
-# General Analysis (15%):
-
 ## Genre, similar games, market positioning:
 
 
