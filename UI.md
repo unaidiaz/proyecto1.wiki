@@ -2,16 +2,20 @@
 
 At the very start of the game the player can see a ranking of the best scores of the arcade machine and the text “INSERT COIN” on the middle of the screen. When time goes by, a gameplay of the first level of the game is reproduced to show the player the mechanics of the game. After that the title screen of the game is represented on the screen.
 
-![](https://ibb.co/7GP7zGw)
+![](https://i.ibb.co/7GP7zGw/HIGH-SCORES.png)
 
 The title screen of Donkey Kong has the logo of the game on the middle of the screen and at first blinks in two different colors to attract the player, below the logo there is the sprite of the villain of the game, Donkey Kong. Below the sprite there is the copyright of the game “©1981 NINTENDO OF AMERICA INC.”, and above the logo we can see the HUD of the game.
 
+![](https://i.ibb.co/k1TFkxX/TITLE-SCREEN.png)
 
-Between each phase of the game there is a column of gorillas with the message “HOW HIGH CAN YOU GET?” that indicate how high you are in the game (depends on the phase).
+Between each phase of the game there is a column of gorillas sprites with the message “HOW HIGH CAN YOU GET?” that indicate how high you are in the game (depends on the phase).
 
+![](https://i.ibb.co/xHxtf5g/GORILLAS.png)
 
 When the player dies the game over message appears, after a few seconds a new screen with the words “NAME REGISTRATION” will appear who will ask you for your name (in three letters) in order to register your score in the database.
 
+![](https://i.ibb.co/8XSbfn2/GAME-OVER.png)
+![](https://i.ibb.co/QvVmTJZ/NAME-REGISTRATION.png)
 
 # HUD analysis:
 
@@ -20,5 +24,6 @@ The HUD is composed by five main elements: on the high top, we can find the high
 
 On the right part of the HUD, there is the number of the current level displayed in blue, above the level, we have the showiest part of the HUD, which is the bonus of the level, is marked in different colors depending on the phase where the player is , the bonus goes down at the time the time is passing, if the player is fast, the bonus will be higher.
 
+![](https://i.ibb.co/f0bsSRM/HUD.png)
 
 SPRITESHEET OF UI:
