@@ -23,5 +23,12 @@ This is the introductory level of the game. It is implemented for the player to 
 
 ***
 * **Dificulty:** Introductory Level of the game. Easy.
-* **Items / Power-ups:**
+* **Items / Power-ups:** 
+
+_Barrel_
+
+_Oil Barrel_
+
+_Mace:_ Powerup that temporary lets you destroy barrels but it denies you to climb the ladders.
+
 ***
