@@ -1,4 +1,5 @@
-UI
+# UI
+
 WORKFLOW OF THE MENUS:
 
 At the very start of the game the player can see a ranking of the best scores of the arcade machine and the text “INSERT COIN” on the middle of the screen. When time goes by, a gameplay of the first level of the game is reproduced to show the player the mechanics of the game. After that the title screen of the game is represented on the screen.
