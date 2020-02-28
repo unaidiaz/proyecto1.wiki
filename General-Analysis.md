@@ -1,4 +1,4 @@
-## Genre, similar games, market positioning:
+# Genre, similar games, market positioning:
 
 
 This videogame, was one of the first platforms videogames. A platforms videogame is a game where you have to control a character over a Serie of platforms, meanwhile you’re avoiding a set of obstacles.
@@ -11,7 +11,7 @@ Donkey Kong was during the first years of the 80’s, when the Arcades were prob
 
 
 
-## Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
+# Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
 
 
 The hardware originally used for run this game was the following one:
@@ -22,7 +22,7 @@ The hardware originally used for run this game was the following one:
 Originally, the game ran in a raster monitor of 224x256 pixels, and it could show 
 256 out of 768 colors. Talking about FPS, in his first version (1981), Donkey Kong was natively executed between 50 and 60 Frames per Second.
 
-## History of the game: Original creators, date of release, hardware (already explained before), history of versions, etc.
+# History of the game: Original creators, date of release, hardware (already explained before), history of versions, etc.
 
 
 About the story of the original game, I would begin talking about his creators. Who were they?
