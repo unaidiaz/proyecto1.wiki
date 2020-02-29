@@ -2,7 +2,7 @@ Welcome to our Project 1 Wiki Page!
 
 Here, you will find all the information we need to develop our videogame, Donkey Kong.
 
-Links to all the differents parts from the Wiki:
+**Links to all the differents parts from the Wiki:**
 
 0.Welcome Page: https://github.com/unaidiaz/proyecto1/wiki/0.-Welcome-Page
 
