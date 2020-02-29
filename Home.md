@@ -15,6 +15,6 @@ Here, you will find all the information we need to develop our videogame, Donkey
 
 4. Audio: https://github.com/unaidiaz/proyecto1/wiki/4.-Audio
 
-5.Game Art: https://github.com/unaidiaz/proyecto1/wiki/5.-Game-Art
+5. Game Art: https://github.com/unaidiaz/proyecto1/wiki/5.-Game-Art
 
 ![](https://statics.vrutal.com/m/078a/078a070b015ee414f228d88194551206.jpg)
