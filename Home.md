@@ -5,15 +5,15 @@ Here, you will find all the information we need to develop our videogame, Donkey
 **Links to all the differents parts from the Wiki:**
 
 
-0.Welcome Page: https://github.com/unaidiaz/proyecto1/wiki/0.-Welcome-Page
+0. Welcome Page: https://github.com/unaidiaz/proyecto1/wiki/0.-Welcome-Page
 
-1.General Analysis: https://github.com/unaidiaz/proyecto1/wiki/1.-General-Analysis
+1. General Analysis: https://github.com/unaidiaz/proyecto1/wiki/1.-General-Analysis
 
-2.Design: https://github.com/unaidiaz/proyecto1/wiki/2.-Design
+2. Design: https://github.com/unaidiaz/proyecto1/wiki/2.-Design
 
-3.UI: https://github.com/unaidiaz/proyecto1/wiki/3.-UI
+3. UI: https://github.com/unaidiaz/proyecto1/wiki/3.-UI
 
-4.Audio: https://github.com/unaidiaz/proyecto1/wiki/4.-Audio
+4. Audio: https://github.com/unaidiaz/proyecto1/wiki/4.-Audio
 
 5.Game Art: https://github.com/unaidiaz/proyecto1/wiki/5.-Game-Art
 
